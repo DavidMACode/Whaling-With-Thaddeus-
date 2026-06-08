@@ -1,0 +1,13 @@
+//
+// Created by David Archer on 10/17/25.
+//
+
+#ifndef C__PROJECTS_DAVIDARCHERHYPERVOLUME7_H
+#define C__PROJECTS_DAVIDARCHERHYPERVOLUME7_H
+
+
+class DavidArcherHyperVolume7 {
+};
+
+
+#endif //C__PROJECTS_DAVIDARCHERHYPERVOLUME7_H
